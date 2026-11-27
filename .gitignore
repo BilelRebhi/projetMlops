@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Prefect
+.prefect/
+
+# Datasets & Models (optionnel selon taille)
+# model.joblib
+# Churn_Modelling.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
